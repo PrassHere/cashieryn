@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 56" fill="none">
+  <defs>
+    <linearGradient id="gNav" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5EEAD4"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="48" height="48" rx="13" fill="url(#gNav)"/>
+  <path d="M36 16.5A13.5 13.5 0 1 0 36 39.5" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round"/>
+  <rect x="22" y="29" width="3.2" height="6.5" rx="1.6" fill="#99F6E4"/>
+  <rect x="27" y="25" width="3.2" height="10.5" rx="1.6" fill="#CCFBF1"/>
+  <rect x="32" y="20.5" width="3.2" height="15" rx="1.6" fill="#FFFFFF"/>
+  <text x="64" y="37" font-family="'Plus Jakarta Sans', 'Inter', sans-serif" font-size="29" font-weight="800" letter-spacing="-0.8" fill="#115E59">Cashieryn</text>
+</svg>

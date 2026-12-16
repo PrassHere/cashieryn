@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 956" fill="none" font-family="'Inter', 'Plus Jakarta Sans', sans-serif">
+  <rect width="440" height="956" fill="#FFFFFF"/>
+  <!-- Status bar -->
+  <text x="28" y="34" font-size="13" font-weight="600" fill="#0F172A">09:41</text>
+  <rect x="162" y="14" width="116" height="28" rx="14" fill="#042F2E"/>
+  <text x="330" y="34" font-size="12" font-weight="500" fill="#475569">Sinyal • 100%</text>
+
+  <text x="28" y="82" font-family="'Plus Jakarta Sans', sans-serif" font-size="24" font-weight="800" fill="#115E59">Kasir</text>
+  <text x="412" y="78" text-anchor="end" font-size="12" font-weight="600" fill="#0D9488">Sesi 3 • Dina</text>
+
+  <rect x="28" y="98" width="186" height="48" rx="12" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="121" y="127" text-anchor="middle" font-size="13" font-weight="700" fill="#115E59">Riwayat Kas</text>
+  <rect x="226" y="98" width="186" height="48" rx="12" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="319" y="127" text-anchor="middle" font-size="13" font-weight="700" fill="#115E59">Tutup Kasir</text>
+
+  <rect x="28" y="158" width="298" height="48" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="44" y="187" font-size="13" fill="#64748B">Cari atau scan barang</text>
+  <rect x="336" y="158" width="76" height="48" rx="12" fill="#0D9488"/>
+  <text x="374" y="187" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Scan</text>
+
+  <text x="28" y="236" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="700" fill="#115E59">Keranjang (3 barang)</text>
+  <rect x="316" y="214" width="96" height="34" rx="10" fill="#F0FDFA" stroke="#99F6E4"/>
+  <text x="364" y="236" text-anchor="middle" font-size="12" font-weight="700" fill="#0D9488">+ Tambah</text>
+
+  <!-- Cart Items -->
+  <rect x="28" y="256" width="384" height="84" rx="12" fill="#FFFFFF" stroke="#CCFBF1"/>
+  <text x="44" y="280" font-size="14" font-weight="700" fill="#0F172A">Beras 5 kg</text>
+  <text x="396" y="280" text-anchor="end" font-size="14" font-weight="700" fill="#0F172A">Rp 68.000</text>
+  <text x="44" y="298" font-size="11" fill="#64748B">Stok 24 jadi 23 (otomatis)</text>
+  <rect x="44" y="306" width="88" height="26" rx="13" fill="#F0FDFA"/>
+  <text x="88" y="323" text-anchor="middle" font-size="12" font-weight="700" fill="#0D9488">−   1   +</text>
+  <rect x="282" y="306" width="54" height="26" rx="8" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="309" y="323" text-anchor="middle" font-size="11" font-weight="600" fill="#0D9488">Edit</text>
+  <rect x="344" y="306" width="54" height="26" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="371" y="323" text-anchor="middle" font-size="11" font-weight="600" fill="#DC2626">Hapus</text>
+
+  <rect x="28" y="348" width="384" height="84" rx="12" fill="#FFFFFF" stroke="#CCFBF1"/>
+  <text x="44" y="372" font-size="14" font-weight="700" fill="#0F172A">Minyak goreng 1 L</text>
+  <text x="396" y="372" text-anchor="end" font-size="14" font-weight="700" fill="#0F172A">Rp 32.000</text>
+  <text x="44" y="390" font-size="11" fill="#64748B">Stok 42 jadi 40 (otomatis)</text>
+  <rect x="44" y="398" width="88" height="26" rx="13" fill="#F0FDFA"/>
+  <text x="88" y="415" text-anchor="middle" font-size="12" font-weight="700" fill="#0D9488">−   2   +</text>
+  <rect x="282" y="398" width="54" height="26" rx="8" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="309" y="415" text-anchor="middle" font-size="11" font-weight="600" fill="#0D9488">Edit</text>
+  <rect x="344" y="398" width="54" height="26" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+  <text x="371" y="415" text-anchor="middle" font-size="11" font-weight="600" fill="#DC2626">Hapus</text>
+
+  <rect x="28" y="440" width="384" height="72" rx="12" fill="#FFFFFF" stroke="#CCFBF1"/>
+  <text x="44" y="466" font-size="14" font-weight="700" fill="#0F172A">Gula 1 kg</text>
+  <text x="396" y="466" text-anchor="end" font-size="14" font-weight="700" fill="#0F172A">Rp 17.000</text>
+  <text x="44" y="486" font-size="11" fill="#64748B">Stok 16 jadi 15 · 1 item</text>
+
+  <!-- Total & Metode -->
+  <text x="28" y="544" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#115E59">Total</text>
+  <text x="412" y="544" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="800" fill="#115E59">Rp 117.000</text>
+
+  <rect x="28" y="560" width="384" height="44" rx="12" fill="#CCFBF1"/>
+  <rect x="32" y="564" width="124" height="36" rx="10" fill="#0D9488"/>
+  <text x="94" y="587" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Tunai</text>
+  <text x="220" y="587" text-anchor="middle" font-size="13" font-weight="600" fill="#115E59">QRIS</text>
+  <text x="346" y="587" text-anchor="middle" font-size="13" font-weight="600" fill="#115E59">Transfer</text>
+
+  <rect x="28" y="616" width="384" height="48" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="44" y="645" font-size="12" fill="#64748B">Uang diterima</text>
+  <text x="396" y="646" text-anchor="end" font-size="16" font-weight="800" fill="#115E59">Rp 150.000</text>
+
+  <!-- Chips -->
+  <rect x="28" y="676" width="88" height="32" rx="16" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="72" y="696" text-anchor="middle" font-size="12" font-weight="600" fill="#0D9488">Uang pas</text>
+  <rect x="124" y="676" width="88" height="32" rx="16" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="168" y="696" text-anchor="middle" font-size="12" font-weight="600" fill="#0D9488">100.000</text>
+  <rect x="220" y="676" width="88" height="32" rx="16" fill="#0D9488"/>
+  <text x="264" y="696" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">150.000</text>
+  <rect x="316" y="676" width="96" height="32" rx="16" fill="#FFFFFF" stroke="#99F6E4"/>
+  <text x="364" y="696" text-anchor="middle" font-size="12" font-weight="600" fill="#0D9488">200.000</text>
+
+  <rect x="28" y="720" width="384" height="56" rx="12" fill="#F0FDFA" stroke="#5EEAD4"/>
+  <text x="44" y="753" font-size="13" font-weight="600" fill="#115E59">Kembalian otomatis</text>
+  <text x="396" y="755" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="800" fill="#0D9488">Rp 33.000</text>
+
+  <rect x="28" y="806" width="384" height="48" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="44" y="835" font-size="13" font-weight="700" fill="#047857">✓ Transaksi disimpan &amp; stok terpotong</text>
+
+  <rect x="28" y="868" width="384" height="48" rx="12" fill="#0D9488"/>
+  <text x="220" y="897" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Simpan Transaksi</text>
+</svg>
